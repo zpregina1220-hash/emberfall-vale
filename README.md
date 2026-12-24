@@ -1,5 +1,11 @@
 # Emberfall Vale — Lanterns of the Hollow Dawn
 
+[![make.fun · best-open-world-game-20261224-0000](https://make.fun/badge/best-open-world-game-20261224-0000.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![rank](https://make.fun/badge/best-open-world-game-20261224-0000/zpregina1220-hash/emberfall-vale/rank.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+[![reward](https://make.fun/badge/best-open-world-game-20261224-0000/zpregina1220-hash/emberfall-vale/reward.svg)](https://make.fun/bounty/best-open-world-game-20261224-0000?utm_source=github&utm_medium=readme&utm_campaign=best-open-world-game-20261224-0000)
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-open-world-game-20261224-0000).
+
 A complete, original open-world adventure that runs offline in a desktop
 browser from static files. No network requests, no image or audio assets:
 every sprite is drawn with canvas code and every sound is synthesised.
